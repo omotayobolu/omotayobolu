@@ -1,7 +1,6 @@
 # Hi, I'm Boluwatife Omotayo
 
-Full-stack software engineer focused on building reliable web applications and backend systems. BSc. Computer Engineering (Obafemi Awolowo University).
-
+Full-stack software engineer focused on building reliable web applications and backend systems.
 ### Featured Work
 - **[Shortlistly](https://shortlistly.app)** — Recruiter-focused CV screening app that parses PDF, DOCX, and ZIP batches, evaluates candidates against job must-haves, and ranks applicants transparently. Built with TypeScript, React, Node.js, and PostgreSQL.
 - **Product Engineering (Contract)** — Full-stack development on production SaaS products across legal-tech (**Tempello**) and health-tech (**ArchiVita**).
