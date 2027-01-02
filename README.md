@@ -3,7 +3,7 @@
 Full-stack software engineer focused on building reliable web applications and backend systems.
 ### Featured Work
 - **[Shortlistly](https://shortlistly.app)** — Recruiter-focused CV screening app that parses PDF, DOCX, and ZIP batches, evaluates candidates against job must-haves, and ranks applicants transparently. Built with TypeScript, React, Node.js, and PostgreSQL.
-- **Product Engineering (Contract)** — Full-stack development on production SaaS products across legal-tech (**Tempello**) and health-tech (**ArchiVita**).
+- **Product Engineering (Contract)** — Full-stack development on production SaaS products across legal-tech and health-tech.
 
 ### Currently Focusing On
 - Backend systems engineering in **Java & PostgreSQL** — state machines, idempotency, failure recovery, and distributed reliability.
